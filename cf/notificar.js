@@ -14,6 +14,10 @@ const RUTA_MOTIVO = {
 
 const ETIQUETAS = {
   motivo: "Motivo", nombre: "Nombre", contacto: "Teléfono o correo", mensaje: "Mensaje", correo: "Correo",
+  edad: "Edad", mayor18: "Mayor de 18", celular: "Celular / WhatsApp", distrito: "Distrito o zona", ocupacion: "Ocupación o estudios",
+  conocio: "Cómo nos conoció", areas: "Áreas de interés", disponibilidad: "Disponibilidad", horas: "Horas por semana", ninez: "Trabajo con niñez",
+  experiencia: "Experiencia previa", motivacion: "Por qué quiere ser voluntaria/o", habilidades: "Habilidades y recursos", perfil: "Perfil o CV (enlace)",
+  referencia: "Persona de referencia", antecedentes: "Acepta entrevista y verificación",
   documento: "Documento", telefono: "Teléfono", domicilio: "Domicilio", tipo: "Tipo", descripcion: "Detalle", pedido: "Pedido del consumidor",
 };
 
@@ -26,6 +30,7 @@ async function mandar(env, id, opciones) {
 export async function notificar(env, formulario, datos, id, codigo, { sinAcuse = false } = {}) {
   if (formulario === "contacto") return contacto(env, datos, id, sinAcuse);
   if (formulario === "boletin") return boletin(env, datos, id, sinAcuse);
+  if (formulario === "voluntariado") return voluntariado(env, datos, id, sinAcuse);
   if (formulario === "reclamaciones") return reclamo(env, datos, id, codigo, sinAcuse);
 }
 
@@ -54,6 +59,29 @@ async function contacto(env, d, id, sinAcuse) {
       text: `Hola ${d.nombre || ""}, recibimos tu mensaje. Te responderemos en 48 horas hábiles. Si estás en peligro, llama a la Línea 100 o a la Policía al 105.`,
     });
   }
+}
+
+// Postulación de voluntariado: va a contacto@ con todo lo necesario para filtrar a la persona.
+async function voluntariado(env, d, id, sinAcuse) {
+  const destino = buzon(env, "contacto");
+  const respuesta = esCorreo(d.correo) ? d.correo.trim() : null;
+  const wa = enlaceWhatsApp(d.celular);
+  const resumen = [d.edad && `${d.edad} años`, d.distrito, d.ocupacion].filter(Boolean).join(" · ");
+  const botones = (wa ? boton(wa, "Escribir por WhatsApp") : "")
+    + (respuesta ? boton(`mailto:${respuesta}?subject=${encodeURIComponent("Voluntariado en Fundación Atenea")}`, "Responder por correo") : "")
+    + boton(ADMIN + "?f=voluntariado", "Ver todas en el panel");
+  await mandar(env, id, {
+    to: destino, replyTo: respuesta || undefined,
+    subject: `[Voluntariado] ${d.nombre || "Nueva postulación"} · ${d.areas || "sin área"} · #${id}`,
+    html: marco(`Nueva postulación de voluntariado`, `<p style="margin:0 0 6px;font-size:15px"><strong>${esc(d.nombre || "")}</strong></p><p style="margin:0 0 14px;font-size:13px;color:#6E5566">${esc(resumen)}</p>${filas(d, ETIQUETAS)}<p style="margin-top:16px">${botones}</p>`),
+    text: Object.entries(d).filter(([k, v]) => v && k !== "autorizo").map(([k, v]) => `${ETIQUETAS[k] || k}: ${v}`).join("\n") + `\n\nPanel: ${ADMIN}?f=voluntariado`,
+  });
+  if (respuesta && !sinAcuse) await mandar(env, id, {
+    to: respuesta, replyTo: destino,
+    subject: "Recibimos tu postulación como voluntaria/o · Fundación Atenea",
+    html: marco("¡Gracias por querer sumarte!", `<p>Hola ${esc(d.nombre || "")}, recibimos tu postulación. Nuestro equipo la revisa y, si tu perfil coincide con lo que necesitamos, te escribiremos por WhatsApp o correo para coordinar una breve entrevista.</p><p style="font-size:13px;color:#6E5566">Tus datos se guardan con reserva y solo los ve el equipo que coordina el voluntariado (Ley N.º 29733).</p>`),
+    text: `Hola ${d.nombre || ""}, recibimos tu postulación como voluntaria/o. Si tu perfil coincide, te escribiremos para coordinar una entrevista.`,
+  });
 }
 
 async function boletin(env, d, id, sinAcuse) {

@@ -149,7 +149,7 @@ FAQ = [
  ("¿Cómo sé que mi donación llega a quien la necesita?","Publicaremos estados financieros y una memoria anual con resultados, personas atendidas y uso de los fondos. Solo recibiremos donaciones por los canales oficiales publicados en esta web, que aún no están habilitados."),
  ("¿La fundación está formalmente constituida?","Sí. La Fundación Atenea Piura Perú está inscrita en SUNARP (partida N.º 11345692, Piura, inscrita el 21 de octubre de 2026) y tiene RUC 20616737172. Está en trámite su inscripción ante el Consejo de Supervigilancia de Fundaciones; publicaremos cada documento en la sección de Transparencia."),
  ("¿Quién puede pedir ayuda?","Mujeres y varones en situación de violencia o abandono, niñas y niños en riesgo, personas enfermas sin recursos y familias en situación de vulnerabilidad, desde Piura y a distancia en todo el Perú. Escríbenos y evaluamos tu caso sin compromiso."),
- ("¿Cómo puedo ser voluntaria, voluntario o aliado?","Escríbenos desde la página de contacto contándonos tu profesión o la de tu organización. Buscamos profesionales de salud, derecho, psicología, educación y comunicación, además de empresas e instituciones."),
+ ("¿Cómo puedo ser voluntaria, voluntario o aliado?","Para ser voluntaria o voluntario, llena el formulario de la página de voluntariado; para alianzas, escríbenos desde contacto contándonos tu organización. Buscamos profesionales de salud, derecho, psicología, educación y comunicación, además de empresas e instituciones."),
 ]
 
 STEPS = """<div class="steps">
@@ -518,7 +518,7 @@ phero(["Guías y novedades"], 'Información <span class="ital mag">que acompaña
 <section class="sec" id="guias"><div class="wrap">
   {shead("01","Guías",'Información <span class="ital">que acompaña.</span>')}
   <div class="rows">
-    <article class="row"><span class="n">Violencia</span><h3>¿Sufres violencia? Estos son tus canales de ayuda gratuitos</h3><div class="body"><p>Nadie tiene que enfrentar la violencia solo ni sola. En el Perú existen servicios gratuitos y confidenciales todos los días, para mujeres y para varones.</p><ul><li><strong>Línea 100:</strong> gratuita, 24 horas, orientación y derivación inmediata.</li><li><strong>Centros Emergencia Mujer:</strong> atención legal, psicológica y social gratuita; atienden también a varones.</li><li><strong>Emergencia:</strong> Policía al 105.</li></ul></div></article>
+    <article class="row"><span class="n">Violencia</span><h3>¿Sufres violencia? Estos son tus canales de ayuda gratuitos</h3><div class="body"><p>Nadie tiene que enfrentar la violencia solo ni sola. En el Perú existen servicios gratuitos y confidenciales todos los días, para mujeres y para varones.</p><ul><li style="margin-bottom:10px"><strong>Línea 100:</strong> gratuita, 24 horas, orientación y derivación inmediata.</li><li><strong>Centros Emergencia Mujer:</strong> atención legal, psicológica y social gratuita; atienden también a varones.</li><li><strong>Emergencia:</strong> Policía al 105.</li></ul></div></article>
     <article class="row"><span class="n">Salud</span><h3>Cómo acompañar a un familiar durante un tratamiento</h3><div class="body"><p>Una enfermedad cambia la vida de toda la familia. Estos consejos hacen el camino más llevadero.</p><ul><li>Guarda en una carpeta recetas, resultados y citas.</li><li>Si tienes SIS, consulta qué medicamentos y exámenes están cubiertos.</li><li>Cuida también de ti: comparte las tareas y pide ayuda.</li></ul></div></article>
     <article class="row"><span class="n">Niñez</span><h3>Anemia infantil: señales y cómo prevenirla</h3><div class="body"><p>Casi la mitad de niñas y niños pequeños de Piura tiene anemia. Se puede prevenir.</p><ul><li>Controla la hemoglobina en el centro de salud desde los 6 meses.</li><li>Incluye sangrecita, hígado, bazo o pescado en sus comidas.</li><li>Pide los suplementos gratuitos de hierro en tu establecimiento de salud.</li></ul></div></article>
   </div>
@@ -667,7 +667,7 @@ phero(["Involúcrate"], 'Suma tu color <span class="ital mag">al mosaico.</span>
 <section class="sec bg-ink" id="voluntariado"><div class="wrap split">
   <div class="l"><p class="eyebrow"><b>03</b> Voluntariado</p><h2 class="h2" style="margin-top:28px">Dona tu tiempo <span class="ital cor">y tu talento.</span></h2></div>
   <div class="r"><p class="lead">Profesionales y estudiantes de salud, derecho, psicología, educación y comunicación pueden sumarse a campañas, acompañamiento hospitalario, refuerzo escolar y asesorías gratuitas.</p>
-  <div class="btns" style="margin-top:36px"><a class="btn btn-main" href="contacto.html">Quiero ser voluntaria/o →</a></div></div>
+  <div class="btns" style="margin-top:36px"><a class="btn btn-main" href="voluntariado.html">Quiero ser voluntaria/o →</a></div></div>
 </div></section>
 
 <section class="sec bg-white" id="alianzas"><div class="wrap split">
@@ -749,7 +749,7 @@ phero(["Consultorías"], 'Tu organización también <span class="ital mag">trans
   <div class="l"><p class="eyebrow"><b>02</b> Para quién</p><h2 class="h2-s" style="margin:28px 0 40px">Organizaciones <span class="ital">que quieren hacerlo bien.</span></h2>
   <ul class="list"><li>Empresas que deben cumplir la Ley N.º 27942 de prevención del hostigamiento sexual y capacitar a su personal.</li><li>Municipalidades y gobiernos regionales que necesitan apoyo técnico en programas sociales.</li><li>Instituciones educativas, colegios profesionales y gremios de Piura.</li><li>Empresas que quieren diseñar o medir sus programas de responsabilidad social.</li></ul></div>
   <div class="r"><p class="eyebrow"><b>03</b> Cómo trabajamos</p><h2 class="h2-s" style="margin:28px 0 40px">Cuatro <span class="ital">pasos.</span></h2>
-  <ul class="list amber"><li><strong>Diagnóstico:</strong> una reunión gratuita para entender tu necesidad.</li><li><strong>Propuesta:</strong> alcance, cronograma y costo por escrito.</li><li><strong>Ejecución:</strong> talleres presenciales en Piura o virtuales, con materiales y certificados de participación.</li><li><strong>Informe:</strong> resultados y recomendaciones al cierre.</li></ul>
+  <ul class="list amber"><li style="margin-bottom:10px"><strong>Diagnóstico:</strong> una reunión gratuita para entender tu necesidad.</li><li><strong>Propuesta:</strong> alcance, cronograma y costo por escrito.</li><li><strong>Ejecución:</strong> talleres presenciales en Piura o virtuales, con materiales y certificados de participación.</li><li><strong>Informe:</strong> resultados y recomendaciones al cierre.</li></ul>
   <p class="callout">Todo lo que recibimos por estos servicios se destina íntegramente a los programas de la fundación. Trabajamos de forma técnica y no partidaria.</p></div>
 </div></section>
 <section class="sec bg-ink"><div class="wrap">
@@ -762,6 +762,85 @@ phero(["Consultorías"], 'Tu organización también <span class="ital mag">trans
   </div>
 </div></section>
 """ + cta())
+
+
+# ---------------- VOLUNTARIADO ----------------
+VOL_FORM = """<form class="form" name="voluntariado" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-mail="Postulación de voluntariado" data-ok="¡Gracias por postular! Revisamos cada postulación y te escribiremos por WhatsApp o correo si tu perfil coincide con lo que necesitamos." novalidate>
+  <input type="hidden" name="form-name" value="voluntariado"><p hidden><label>No llenar: <input name="bot-field"></label></p>
+  <h2 class="h2-s f full" style="font-size:28px">1. Quién eres</h2>
+  <div class="f full"><label for="v-nombre">Nombres y apellidos</label><input id="v-nombre" name="nombre" autocomplete="name" required></div>
+  <div class="f"><label for="v-edad">Edad</label><input id="v-edad" name="edad" type="number" min="18" max="90" inputmode="numeric" required></div>
+  <div class="f"><label for="v-cel">Celular (WhatsApp)</label><input id="v-cel" name="celular" type="tel" autocomplete="tel" inputmode="tel" required></div>
+  <div class="f"><label for="v-correo">Correo electrónico</label><input id="v-correo" name="correo" type="email" autocomplete="email" required></div>
+  <div class="f"><label for="v-distrito">Distrito donde vives</label><input id="v-distrito" name="distrito" placeholder="Ej.: Piura, Castilla, Veintiséis de Octubre" required></div>
+  <div class="f full"><label for="v-ocup">¿A qué te dedicas o qué estudias?</label><input id="v-ocup" name="ocupacion" placeholder="Ej.: enfermera, estudiante de Derecho en la UDEP, diseñador" required></div>
+  <div class="f full"><label for="v-conocio">¿Cómo conociste la fundación?</label><input id="v-conocio" name="conocio" placeholder="Redes sociales, un amigo, la campaña médica…"></div>
+
+  <h2 class="h2-s f full" style="font-size:28px;margin-top:24px">2. Cómo quieres ayudar</h2>
+  <div class="f full"><span class="flabel" id="v-areas-l">Áreas que te interesan (puedes marcar varias)</span>
+    <div class="chips" role="group" aria-labelledby="v-areas-l">
+      __AREAS__
+    </div></div>
+  <div class="f full"><span class="flabel" id="v-disp-l">¿Cuándo podrías ayudar? (marca todas las que apliquen)</span>
+    <div class="chips" role="group" aria-labelledby="v-disp-l">
+      __DISP__
+    </div></div>
+  <div class="f full"><span class="flabel" id="v-horas-l">¿Cuántas horas por semana podrías dedicar?</span>
+    <div class="chips" role="radiogroup" aria-labelledby="v-horas-l">
+      __HORAS__
+    </div></div>
+  <div class="f full"><span class="flabel" id="v-ninez-l">¿Has trabajado o convivido con niñas, niños o personas en situación de vulnerabilidad?</span>
+    <div class="chips" role="radiogroup" aria-labelledby="v-ninez-l">
+      __NINEZ__
+    </div></div>
+
+  <h2 class="h2-s f full" style="font-size:28px;margin-top:24px">3. Cuéntanos más</h2>
+  <div class="f full"><label for="v-mot">¿Por qué quieres ser voluntaria o voluntario de Atenea?</label><textarea id="v-mot" name="motivacion" maxlength="1500" required></textarea></div>
+  <div class="f full"><label for="v-exp">¿Has sido voluntaria/o antes? ¿Dónde y haciendo qué? <small>(opcional)</small></label><textarea id="v-exp" name="experiencia" maxlength="1500" style="min-height:90px"></textarea></div>
+  <div class="f full"><label for="v-hab">¿Qué habilidades o recursos podrías aportar? <small>(opcional)</small></label><textarea id="v-hab" name="habilidades" maxlength="1500" placeholder="Idiomas, cámara, movilidad propia, manejo de redes, primeros auxilios, contactos…" style="min-height:90px"></textarea></div>
+  <div class="f full"><label for="v-perfil">Enlace a tu LinkedIn, Instagram o CV <small>(opcional)</small></label><input id="v-perfil" name="perfil" type="url" inputmode="url" placeholder="https://"></div>
+  <div class="f full"><label for="v-ref">Una persona que pueda dar referencia de ti <small>(opcional: nombre, relación y teléfono)</small></label><input id="v-ref" name="referencia"></div>
+
+  <label class="consent"><input type="checkbox" name="mayor18" value="si" required> Tengo 18 años o más.</label>
+  <label class="consent"><input type="checkbox" name="antecedentes" value="si" required> Entiendo que, por trabajar con niñez y personas vulnerables, la fundación puede entrevistarme y pedirme una verificación de antecedentes antes de asignarme tareas.</label>
+  <label class="consent"><input type="checkbox" name="autorizo" value="si" required> Autorizo el tratamiento de mis datos conforme a la Ley N.º 29733, solo para evaluar mi postulación al voluntariado.</label>
+  <div class="send"><button class="btn btn-main" type="submit">Enviar postulación →</button><small role="status">Revisamos cada postulación y te escribimos si tu perfil coincide.</small></div>
+</form>"""
+VOL_FORM = (VOL_FORM.replace("__AREAS__", """<input type="checkbox" name="areas" id="va1" value="Campañas médicas y salud"><label for="va1">Campañas médicas y salud</label>
+      <input type="checkbox" name="areas" id="va2" value="Orientación legal o psicológica"><label for="va2">Orientación legal o psicológica</label>
+      <input type="checkbox" name="areas" id="va3" value="Niñez y refuerzo escolar"><label for="va3">Niñez y refuerzo escolar</label>
+      <input type="checkbox" name="areas" id="va4" value="Ayuda humanitaria y logística"><label for="va4">Ayuda humanitaria y logística</label>
+      <input type="checkbox" name="areas" id="va5" value="Comunicación, diseño y redes"><label for="va5">Comunicación, diseño y redes</label>
+      <input type="checkbox" name="areas" id="va6" value="Alianzas y recaudación"><label for="va6">Alianzas y recaudación</label>
+      <input type="checkbox" name="areas" id="va7" value="Otra (la cuento abajo)"><label for="va7">Otra (la cuento abajo)</label>""").replace("__DISP__", """<input type="checkbox" name="disponibilidad" id="vd1" value="Entre semana (mañana)"><label for="vd1">Entre semana (mañana)</label>
+      <input type="checkbox" name="disponibilidad" id="vd2" value="Entre semana (tarde)"><label for="vd2">Entre semana (tarde)</label>
+      <input type="checkbox" name="disponibilidad" id="vd3" value="Sábados"><label for="vd3">Sábados</label>
+      <input type="checkbox" name="disponibilidad" id="vd4" value="Domingos"><label for="vd4">Domingos</label>
+      <input type="checkbox" name="disponibilidad" id="vd5" value="Solo campañas puntuales"><label for="vd5">Solo campañas puntuales</label>""").replace("__HORAS__", """<input type="radio" name="horas" id="vh1" value="1 a 2 horas" required><label for="vh1">1 a 2 horas</label>
+      <input type="radio" name="horas" id="vh2" value="3 a 5 horas"><label for="vh2">3 a 5 horas</label>
+      <input type="radio" name="horas" id="vh3" value="6 horas o más"><label for="vh3">6 horas o más</label>
+      <input type="radio" name="horas" id="vh4" value="Solo en campañas"><label for="vh4">Solo en campañas</label>""").replace("__NINEZ__", """<input type="radio" name="ninez" id="vn1" value="Sí, con experiencia" required><label for="vn1">Sí, con experiencia</label>
+      <input type="radio" name="ninez" id="vn2" value="Algo"><label for="vn2">Algo</label>
+      <input type="radio" name="ninez" id="vn3" value="No todavía"><label for="vn3">No todavía</label>"""))
+
+PAGES["voluntariado.html"] = ("Postula como voluntaria/o · Fundación Atenea", "Completa el formulario para sumarte como voluntaria o voluntario de la Fundación Atenea en Piura.", "voluntariado.html",
+phero([("involucrate.html","Involúcrate"), "Voluntariado"], 'Dona tu tiempo <span class="ital mag">y tu talento.</span>',
+ "Cuéntanos quién eres y cómo quieres ayudar. Revisamos cada postulación y te escribimos si tu perfil coincide con lo que necesitamos.",
+ f'<a class="btn btn-line" href="{WA_URL}" target="_blank" rel="noopener">Escribir por WhatsApp</a><small>Solo para personas de 18 años o más.</small>') + f"""
+<section class="sec bg-white"><div class="wrap split">
+  <div class="l">
+    <p class="eyebrow"><b>01</b> Cómo funciona</p>
+    <ol style="display:block;margin-top:32px;padding-left:22px;line-height:1.7">
+      <li style="margin-bottom:10px"><strong>Llenas el formulario</strong> (toma unos 3 minutos).</li>
+      <li style="margin-bottom:10px"><strong>Revisamos tu postulación</strong> según las áreas y el tiempo que necesitamos cubrir.</li>
+      <li style="margin-bottom:10px"><strong>Te escribimos</strong> por WhatsApp o correo para una breve entrevista.</li>
+      <li style="margin-bottom:10px"><strong>Te asignamos tareas</strong> acordes a tu perfil, con acompañamiento del equipo.</li>
+    </ol>
+    <p class="callout" style="margin-top:28px">Trabajamos con niñez y personas en situación de vulnerabilidad: por eso hacemos entrevista y verificación antes de asignar tareas.</p>
+  </div>
+  <div class="r">{{FORM}}</div>
+</div></section>
+""")
 
 # ---------------- CONTACTO ----------------
 CONTACT_FAQ = [
@@ -893,6 +972,7 @@ SEO_META = {
  "programas.html": ("Programas sociales gratuitos en Piura · Fundación Atenea", "Seis programas gratuitos de la Fundación Atenea en Piura: apoyo a mujeres, varones y familias, niñez, salud, orientación legal y psicológica, y ayuda humanitaria."),
  "historias.html": ("Guías de ayuda y novedades en Piura · Fundación Atenea", "Guías prácticas para Piura: asesoría legal gratuita, violencia familiar, pensión de alimentos, SIS gratuito y cómo donar. Además, nuestra primera campaña médica gratuita."),
  "involucrate.html": ("Dona o sé voluntaria/o en Piura · Fundación Atenea", "Dona, ofrece tu tiempo como voluntaria o voluntario o súmate como aliado de la Fundación Atenea, fundación sin fines de lucro con sede en Piura."),
+ "voluntariado.html": ("Sé voluntaria o voluntario en Piura · Fundación Atenea", "Postula como voluntaria o voluntario de la Fundación Atenea en Piura: campañas médicas, orientación, niñez, ayuda humanitaria y comunicación."),
  "transparencia.html": (None, "Estatuto, órganos de gobierno, estados financieros y memoria anual de la Fundación Atenea, fundación sin fines de lucro en Piura. Cuentas claras y verificables."),
  "contacto.html": ("Contacto y ubicación en Piura · Fundación Atenea", "Escríbenos, llámanos o visítanos en Piura: " + ADDR + ". Atención " + HOURS.lower() + "."),
  "privacidad.html": (None, "Política de privacidad de la Fundación Atenea (Piura, Perú): qué datos personales recogemos, para qué los usamos, cuánto tiempo los conservamos y cómo ejercer tus derechos."),
@@ -949,7 +1029,7 @@ def sitemap():
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + '</urlset>\n'
 
 for f,(title,desc,cur,body) in PAGES.items():
-    body = body.replace("{FORM}", CONTACT_FORM).replace("{NEWS}", NEWS)
+    body = body.replace("{FORM}", VOL_FORM if f == "voluntariado.html" else CONTACT_FORM).replace("{NEWS}", NEWS)
     if f in SEO_META:
         t, d = SEO_META[f]; title = t or title; desc = d or desc
     h = head(title, desc, "" if f=="index.html" else f[:-5])
