@@ -5,6 +5,8 @@ import { notificar } from "../../cf/notificar.js";
 const CAMPOS = {
   contacto: ["motivo", "nombre", "contacto", "mensaje", "autorizo"],
   boletin: ["nombre", "correo"],
+  // Postulación de voluntariado: datos para filtrar a las personas antes de la entrevista.
+  voluntariado: ["nombre", "edad", "mayor18", "celular", "correo", "distrito", "ocupacion", "conocio", "areas", "disponibilidad", "horas", "ninez", "experiencia", "motivacion", "habilidades", "perfil", "referencia", "antecedentes", "autorizo"],
   reclamaciones: ["nombre", "documento", "telefono", "domicilio", "correo", "tipo", "descripcion", "pedido", "autorizo"],
 };
 
@@ -20,8 +22,12 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (fd.get("bot-field")) return json(200, { ok: true });          // trampa antispam
   if (!(await turnstileOk(env, fd.get("cf-turnstile-response"), request))) return json(403, { error: "No pudimos verificar que eres una persona. Recarga la página e inténtalo otra vez." });
   const datos = {};
-  for (const k of CAMPOS[f]) datos[k] = String(fd.get(k) ?? "").trim().slice(0, 4000);
+  for (const k of CAMPOS[f]) datos[k] = fd.getAll(k).map(v => String(v).trim()).filter(Boolean).join(", ").slice(0, 4000);   // getAll: casillas múltiples (áreas, disponibilidad)
   if (CAMPOS[f].includes("autorizo") && !datos.autorizo) return json(400, { error: "Debes autorizar el uso de tus datos." });
+  if (f === "voluntariado") {
+    if (!datos.mayor18) return json(400, { error: "El voluntariado en la fundación es para personas de 18 años o más." });
+    if (!datos.nombre || !datos.celular || !datos.motivacion) return json(400, { error: "Completa tu nombre, tu celular y por qué quieres ser voluntaria o voluntario." });
+  }
   let id;
   try {
     id = await guardar(env, f, datos, request);

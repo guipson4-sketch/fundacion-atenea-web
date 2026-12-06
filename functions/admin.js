@@ -52,7 +52,7 @@ export async function onRequestGet({ request, env }) {
 <title>Mensajes · Fundación Atenea</title><style>body{font:15px/1.5 system-ui,sans-serif;margin:0;background:#FBF7F3;color:#2A0F22}main{max-width:1100px;margin:0 auto;padding:32px 20px}
 h1{color:#3E0D2C}a{color:#D6287F}table{width:100%;border-collapse:collapse;background:#fff}td,th{padding:10px;border-bottom:1px solid #eee;vertical-align:top;text-align:left}
 th{background:#3E0D2C;color:#fff}dl{margin:0}dt{font-weight:600;font-size:12px;text-transform:uppercase;color:#6E5566}dd{margin:0 0 6px}</style></head><body><main>
-<h1>Mensajes recibidos</h1><p><a href="?">Todos</a> · <a href="?f=contacto">Contacto</a> · <a href="?f=boletin">Boletín</a> · <a href="?f=reclamaciones">Reclamaciones</a> · <a href="?f=donacion">Donaciones aprobadas</a> · <a href="?f=donacion-iniciada">Donaciones iniciadas</a></p>
+<h1>Mensajes recibidos</h1><p><a href="?">Todos</a> · <a href="?f=contacto">Contacto</a> · <a href="?f=voluntariado">Voluntariado</a> · <a href="?f=boletin">Boletín</a> · <a href="?f=reclamaciones">Reclamaciones</a> · <a href="?f=donacion">Donaciones aprobadas</a> · <a href="?f=donacion-iniciada">Donaciones iniciadas</a></p>
 <table><tr><th>#</th><th>Fecha</th><th>Formulario</th><th>Datos</th><th>Correo</th></tr>${rows}</table></main></body></html>`,
     { headers: { ...SEGURIDAD, "content-type": "text/html; charset=utf-8" } });
 }

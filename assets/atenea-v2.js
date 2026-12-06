@@ -34,7 +34,7 @@
         })
         .then(function(d){
           f.reset();
-          var msg='¡Gracias! Recibimos tu mensaje y te responderemos pronto.';
+          var msg=f.getAttribute('data-ok')||'¡Gracias! Recibimos tu mensaje y te responderemos pronto.';
           if(d&&d.codigo) msg='Recibimos tu reclamación. Tu hoja es la N.º '+d.codigo+'. Te enviamos una copia al correo que indicaste.';
           if(st){st.textContent=msg;st.style.color='#1F7A4D'}
           if(window.gtag) gtag('event','generate_lead',{form_name:f.getAttribute('name')||f.getAttribute('data-mail')||'formulario'});
