@@ -1,0 +1,50 @@
+{
+ "agua-medio-piura": {
+  "dur": 55.5,
+  "bytes": 8814193
+ },
+ "alimentos-inundaciones-piura": {
+  "dur": 75.8,
+  "bytes": 11986465
+ },
+ "canastas-las-lomas": {
+  "dur": 30.5,
+  "bytes": 4437658
+ },
+ "canastas-navidenas-piura": {
+  "dur": 50.2,
+  "bytes": 7984156
+ },
+ "chocolatada-kongacha": {
+  "dur": 67.07,
+  "bytes": 10250267
+ },
+ "inundaciones-catacaos": {
+  "dur": 48.23,
+  "bytes": 7069383
+ },
+ "lo-que-el-agua-no-se-lleva": {
+  "dur": 83.5,
+  "bytes": 10377175
+ },
+ "navidad-kongacha": {
+  "dur": 61.67,
+  "bytes": 9331821
+ },
+ "navidad-solidaria-utp": {
+  "dur": 55.4,
+  "bytes": 7820427
+ },
+ "navidad-tambo-grande": {
+  "dur": 66.6,
+  "bytes": 10138900
+ },
+ "rumbo-a-kongacha": {
+  "dur": 80.5,
+  "bytes": 12172427
+ },
+ "show-navideno-ninos": {
+  "dur": 44.93,
+  "bytes": 6718601
+ }
+}
