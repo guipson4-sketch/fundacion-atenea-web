@@ -4,6 +4,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from guias import GUIDES, GUIDE_FILES, EMERGENCIA, UPDATED as GUIDES_UPDATED
 from videos import VIDEOS, VIDEO_FILES, BY_SLUG, IG
+from articulos import ARTICULOS, a_html
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), "..")
 
 WA = "51907841529"; WA_TXT = "907 841 529"      # WhatsApp oficial de la fundación
@@ -60,7 +61,7 @@ def head(title, desc, canon=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/atenea-v3.css?v=20261228b">{analytics_tags()}
+<link rel="stylesheet" href="assets/atenea-v3.css?v=20261228c">{analytics_tags()}
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -110,7 +111,7 @@ FOOT = f"""</main>
   </div>
 </footer>
 <a class="wa-float" href="{WA_URL}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a la Fundación Atenea"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-2c1.9 1 4 1.6 6.4 1.6 7.2 0 13-5.8 13-12.9S23.2 3 16 3zm0 23.300c-2.100 0-4.100-.6-5.800-1.700l-.4-.2-3.900 1.200 1.300-3.800-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.300 10 10.100 5.400 16 5.400s10.700 4.600 10.700 10.300S21.900 26.300 16 26.300zm5.900-7.600c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.6l.5-.6c.2-.2.200-.3.300-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.600 5.700 5 .8.300 1.400.5 1.900.7.8.2 1.500.2 2.100.1.600-.1 1.900-.8 2.200-1.500.3-.8.3-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg><span>WhatsApp</span></a>
-<script src="assets/atenea-v2.js?v=20261228b"></script>
+<script src="assets/atenea-v2.js?v=20261228c"></script>
 </body>
 </html>
 """
@@ -642,7 +643,8 @@ def vgrid(items):
     return '<div class="vgrid">' + "".join(vcard(v) for v in items) + '</div>'
 
 def video_page(v):
-    secs = "".join(f'<h2>{h2}</h2>' + "".join(f'<h3>{h3}</h3><p>{p}</p>' for h3, p in subs) for h2, subs in v["secs"])
+    secs = a_html(ARTICULOS[v["slug"]])
+    mins = max(1, round(len(__import__("re").sub("<.*?>", " ", secs).split()) / 200))
     rel = "".join(f'<li><a href="{p[0]}">{p[1]}</a></li>' for p in PROGRAMS if p[0] in v["related"])
     PAGES[v["file"]] = (v["seo"], v["desc"], "historias.html", f"""<section class="vpage"><div class="wrap">
   {crumb(("historias.html","Historias"), ("videos.html","Videos"), v["tag"])}
@@ -650,7 +652,7 @@ def video_page(v):
     <div class="vhead">
       <h1>{v["h1"]}</h1>
       <p class="lead">{v["lead"]}</p>
-      <p class="vmeta"><span>{v["place"]}</span><span>Publicado el <time datetime="{v["date"][:10]}">{fecha_es(v["date"])}</time></span><span>Duración {dur_txt(v["slug"])}</span></p>
+      <p class="vmeta"><span>{v["place"]}</span><span>Publicado el <time datetime="{v["date"][:10]}">{fecha_es(v["date"])}</time></span><span>{mins} min de lectura</span><span>Video de {dur_txt(v["slug"])}</span></p>
       <div class="btns"><a class="btn btn-main" href="voluntariado.html">Quiero ser voluntaria/o →</a><a class="btn btn-line" href="involucrate.html#donar">Donar</a></div>
     </div>
     <figure class="vplayer"><video controls playsinline preload="metadata" poster="assets/img/videos/{v["slug"]}.jpg" width="720" height="1280" aria-label="{v["short"]}"><source src="assets/video/{v["slug"]}.mp4" type="video/mp4">Tu navegador no puede reproducir el video. <a href="{IG}{v["ig"]}/">Míralo en Instagram</a>.</video>
@@ -658,11 +660,8 @@ def video_page(v):
   </div>
 </div></section>
 <section class="sec bg-white"><div class="wrap">
-  <article class="guide vtext">
+  <article class="guide vtext vart">
     {secs}
-    <h2>Cómo ayudar a la Fundación Atenea</h2>
-    <h3>Súmate como voluntaria o voluntario</h3><p>Llena el <a href="voluntariado.html">formulario de voluntariado</a> y cuéntanos en qué te gustaría apoyar.</p>
-    <h3>Dona o apoya con tu institución</h3><p>Conoce <a href="involucrate.html#donar">cómo donar</a> y <a href="involucrate.html#alianzas">cómo ser aliado</a>, o escríbenos por <a href="{WA_URL}" target="_blank" rel="noopener">WhatsApp al {WA_TXT}</a>.</p>
     {f'<h2>Programas relacionados</h2><ul class="list">{rel}</ul>' if rel else ""}
     <p class="muted guide-note">Las imágenes de niñas y niños se publican con la autorización de sus madres, padres o tutores.</p>
   </article>
@@ -678,8 +677,8 @@ for _v in VIDEOS:
     video_page(_v)
 
 PAGES["videos.html"] = ("Videos de ayuda social en Piura · Fundación Atenea", "Videos de las jornadas de la Fundación Atenea: ayuda por inundaciones, agua, canastas navideñas y Navidad para niñas y niños de Piura y Kongacha.", "historias.html",
-phero([("historias.html","Historias"), "Videos"], 'Videos de ayuda social <span class="ital mag">en Piura.</span>',
-  "Así se ve la ayuda cuando llega: inundaciones, agua, canastas y Navidad en Piura y en Kongacha. Elige un video y conoce la historia detrás.",
+phero([("historias.html","Historias"), "Videos"], 'Videos y crónicas de ayuda social <span class="ital mag">en Piura.</span>',
+  "Así se ve la ayuda cuando llega: inundaciones, agua, canastas y Navidad en Piura y en Kongacha. Mira el video y lee la crónica de cada jornada.",
   '<a class="btn btn-main" href="voluntariado.html">Ser voluntaria/o →</a><a class="btn btn-line" href="https://www.instagram.com/fundacionateneapiura/" target="_blank" rel="noopener">Síguenos en Instagram</a>') + f"""
 <section class="sec bg-white" id="emergencias"><div class="wrap">
   {shead("01","Emergencias",'Lluvias, inundaciones <span class="ital mag">y agua en Piura.</span>',"Ayuda para familias afectadas por las lluvias en Piura, Catacaos y el Medio Piura.")}
@@ -1119,6 +1118,11 @@ def seo_extra(f, title):
         out += jld({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in g["faqs"]]})
     if f in VIDEO_FILES:
         out += jld({"@context":"https://schema.org", **video_ld(next(v for v in VIDEOS if v["file"] == f))})
+    if f in VIDEO_FILES:
+        v = next(x for x in VIDEOS if x["file"] == f)
+        org = {"@type":"NGO","name":"Fundación Atenea","url":SITE+"/","logo":{"@type":"ImageObject","url":SITE+"/assets/logo-atenea-transparente.png"}}
+        out += jld({"@context":"https://schema.org","@type":"Article","headline":v["short"],"description":v["desc"],"inLanguage":"es-PE","datePublished":v["date"],"dateModified":"2026-12-28T15:00:00-05:00",
+          "mainEntityOfPage":SITE+"/"+f[:-5],"image":[SITE+f"/assets/img/videos/{v['slug']}.jpg"],"author":org,"publisher":org})
     if f == "videos.html":
         out += jld({"@context":"https://schema.org","@type":"ItemList","name":"Videos de la Fundación Atenea","itemListElement":[{"@type":"ListItem","position":i+1,"url":SITE+"/"+v["file"][:-5],"name":v["short"]} for i,v in enumerate(VIDEOS)]})
     if f == "historias.html":

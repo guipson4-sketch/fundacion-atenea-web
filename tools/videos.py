@@ -17,14 +17,6 @@ VIDEOS = [
   "desc": "Video: voluntarios de la Fundación Atenea reparten alimentos y bebidas a familias afectadas por las inundaciones en Piura. Mira cómo ayudar.",
   "lead": "El agua entró a las calles y a las casas. Nuestro equipo salió con alimentos preparados y bebidas para acompañar a las familias afectadas.",
   "alt": "Voluntaria de la Fundación Atenea entrega una bebida a una vecina afectada por las inundaciones en Piura",
-  "secs": [("Así fue la entrega de alimentos en Piura", [
-     ("Calles bajo el agua", "El video empieza donde empezó la emergencia: calles inundadas y casas rodeadas de agua en Piura."),
-     ("Del vehículo a las manos de cada familia", "Los voluntarios descargan las bebidas, arman las bolsas y las reparten una por una. Algunas entregas se hacen en la puerta de la casa; otras, en un punto donde se reúnen los vecinos."),
-     ("La voz de una vecina", "Al final habla una de las personas que vive la emergencia. La escuchamos porque ayudar también es eso: quedarse a oír."),
-   ]), ("Qué necesita una familia después de una inundación", [
-     ("Comida lista y agua segura", "Cuando la cocina se moja y no hay dónde guardar víveres, un plato listo y una bebida cerrada resuelven el día."),
-     ("Compañía en los días que siguen", "Limpiar, secar y volver a empezar toma tiempo. Por eso la ayuda no termina con la primera entrega."),
-   ])],
   "related": ["programa-ayuda.html"], "more": ["inundaciones-catacaos", "agua-medio-piura", "lo-que-el-agua-no-se-lleva"], "t": 43.3,
  },
  {
@@ -35,14 +27,6 @@ VIDEOS = [
   "desc": "Video de la Navidad solidaria en Piura: show infantil, Papá Noel y juguetes para niñas y niños, con el apoyo de la Universidad Tecnológica del Perú (UTP).",
   "lead": "Show infantil, Papá Noel, juguetes y muchas niñas y niños bailando. Una jornada que fue posible gracias a un aliado que creyó en esta causa.",
   "alt": "Una animadora y un reno saludan junto a niñas y niños en la Navidad solidaria de la Fundación Atenea en Piura",
-  "secs": [("Cómo fue la Navidad solidaria en Piura", [
-     ("Show infantil con Papá Noel", "Animadoras, un reno y Papá Noel hacen bailar a las niñas y los niños, que siguen el show en ronda bajo el techo de la losa."),
-     ("Entrega de juguetes", "Después del show llega la entrega. Cada juguete lleva detrás el cariño de muchas personas que donaron, empacaron y cargaron."),
-     ("Una voz de la jornada", "En la última parte del video, una de las personas que estuvo ese día habla a la cámara."),
-   ]), ("Gracias, Universidad Tecnológica del Perú", [
-     ("Una alianza que multiplica la ayuda", "Con el apoyo de la UTP logramos llegar a más personas. Cuando una institución se suma, la ayuda alcanza para más familias."),
-     ("¿Tu empresa o universidad quiere sumarse?", 'Trabajamos con instituciones que quieran llevar ayuda a las comunidades de Piura. <a href="involucrate.html#alianzas">Conoce cómo ser aliado</a>.'),
-   ])],
   "related": ["programa-ninez.html"], "more": ["inundaciones-catacaos", "show-navideno-ninos", "navidad-tambo-grande"], "t": 11.9,
  },
  {
@@ -53,14 +37,6 @@ VIDEOS = [
   "desc": "Video de la ayuda en Catacaos, Piura: con el agua hasta las rodillas, la Fundación Atenea llevó baldes con ayuda a familias inundadas, junto a la UTP.",
   "lead": "Caminamos con el agua hasta las rodillas, de puerta en puerta, para llevar un poquito de esperanza a las familias de Catacaos.",
   "alt": "Voluntaria de la Fundación Atenea lleva un balde con ayuda en Catacaos",
-  "secs": [("La emergencia en Catacaos, vista de cerca", [
-     ("Casas con el agua adentro", "Patios convertidos en lagunas, ropa y zapatos flotando, familias paradas en el único rincón seco. Eso encontró el equipo al llegar a Catacaos."),
-     ("Baldes con ayuda para cada hogar", "La ayuda va en baldes con tapa: protege lo que llevan dentro y, después, el balde sigue sirviendo en casa."),
-     ("Una vecina habla por su comunidad", "El video cierra con una vecina que toma la palabra, rodeada de su comunidad."),
-   ]), ("No llegamos solos a Catacaos", [
-     ("El apoyo de la UTP", "Gracias a la Universidad Tecnológica del Perú logramos llegar a más personas en esta jornada."),
-     ("Cómo pedir ayuda", 'Si tu familia fue afectada por las lluvias, <a href="contacto.html">escríbenos</a> y cuéntanos dónde estás. La orientación es gratuita.'),
-   ])],
   "related": ["programa-ayuda.html"], "more": ["alimentos-inundaciones-piura", "navidad-solidaria-utp", "agua-medio-piura"], "t": 23.3,
  },
  {
@@ -71,14 +47,6 @@ VIDEOS = [
   "desc": "Video de la Navidad en Kongacha: juguetes, show infantil y chocolate caliente para niñas y niños de la sierra norte del Perú, con la Fundación Atenea.",
   "lead": "A veces la Navidad empieza con una taza caliente y termina en una fiesta. Así fue nuestro día con las niñas y los niños de Kongacha.",
   "alt": "Niña sonriente con poncho de colores durante la fiesta de Navidad en Kongacha",
-  "secs": [("Un día de fiesta en Kongacha", [
-     ("Primero, una taza caliente", "En la sierra hace frío. Por eso la jornada comienza sirviendo chocolate a cada niña, niño y adulto que espera sentado sobre el pasto."),
-     ("Después, baile y personajes", "Las animadoras, Papá Noel y un reno convierten la explanada en una fiesta, con la comunidad entera alrededor."),
-     ("Y al final, los juguetes", "Los regalos pasan de mano en mano y aparecen las sonrisas que dan sentido al viaje."),
-   ]), ("Lo que nos llevamos de Kongacha", [
-     ("Una comunidad que recibe como en casa", "Ponchos tejidos, sombreros y mucho cariño: las familias de Kongacha nos abrieron su comunidad y participaron en todo."),
-     ("La historia completa del viaje", 'Antes de esta fiesta hubo ríos crecidos y barro. Mira <a href="video-rumbo-a-kongacha.html">el camino a Kongacha</a> y <a href="video-chocolatada-kongacha.html">cómo se preparó la chocolatada</a>.'),
-   ])],
   "related": ["programa-ninez.html"], "more": ["rumbo-a-kongacha", "chocolatada-kongacha", "navidad-tambo-grande"], "t": 39.6,
  },
  {
@@ -89,14 +57,6 @@ VIDEOS = [
   "desc": "Video del show navideño para niñas, niños y familias: agua, bebidas, villancicos y juegos con los voluntarios de la Fundación Atenea de Piura.",
   "lead": "Llevamos agua, bebidas y un show navideño. Entre risas, villancicos y abrazos, recordamos que la solidaridad se vive en comunidad.",
   "alt": "Voluntarios de la Fundación Atenea posan con decenas de niñas, niños y familias después del show navideño",
-  "secs": [("Una mañana de Navidad en comunidad", [
-     ("La llegada a Nuevo Chancay", "El letrero de bienvenida de Nuevo Chancay abre el video. Desde ahí, los voluntarios cargan paquetes de agua y bebidas hasta el punto de encuentro."),
-     ("Música, juegos y un show para la niñez", "Sentados sobre el grass, decenas de niñas y niños siguen a las animadoras, cantan y salen a jugar."),
-     ("La foto de todos juntos", "Familias, niñas, niños y voluntarios se despiden en una sola foto."),
-   ]), ("Por qué celebramos la Navidad en las comunidades", [
-     ("Cada niño, una sonrisa", "Un show y un regalo no resuelven todo, pero le dicen a una niña o a un niño que alguien pensó en ellos."),
-     ("Lleva una jornada a tu comunidad", '¿Conoces un lugar que necesite una actividad así? <a href="contacto.html">Escríbenos</a> y conversemos.'),
-   ])],
   "related": ["programa-ninez.html"], "more": ["navidad-tambo-grande", "navidad-solidaria-utp", "agua-medio-piura"], "t": 38.6,
  },
  {
@@ -107,14 +67,6 @@ VIDEOS = [
   "desc": "Video de la entrega de canastas navideñas y pañales a familias de Piura. Voluntarios de la Fundación Atenea visitan, escuchan y acompañan.",
   "lead": "Llevamos cajas navideñas y pañales a familias que nos abrieron las puertas de su hogar. Escuchamos, compartimos y acompañamos.",
   "alt": "Voluntaria de la Fundación Atenea lleva paquetes de pañales para familias de Piura",
-  "secs": [("Cómo se entregaron las canastas navideñas", [
-     ("Cajas y pañales sobre el hombro", "El equipo baja la carga y la lleva caminando hasta donde esperan las familias."),
-     ("Sentarse a conversar", "La visita no es solo dejar una caja. Los voluntarios se sientan, preguntan y escuchan a cada familia, también a quienes se movilizan en silla de ruedas."),
-     ("El testimonio de una vecina", "Junto a su árbol de Navidad, una mujer comparte unas palabras con el equipo."),
-   ]), ("Donar una canasta navideña en Piura", [
-     ("Qué puede llevar una canasta", "Alimentos que duran, como arroz, menestras, aceite o leche, y artículos de cuidado, como los pañales. Si quieres donar, pregúntanos primero qué hace falta."),
-     ("Cómo coordinar tu aporte", 'Escríbenos por WhatsApp o lee nuestra <a href="guia-como-donar-en-piura.html">guía para donar en Piura</a>.'),
-   ])],
   "related": ["programa-ayuda.html", "programa-salud.html"], "more": ["canastas-las-lomas", "navidad-solidaria-utp", "agua-medio-piura"], "t": 10.8,
  },
  {
@@ -125,14 +77,6 @@ VIDEOS = [
   "desc": "Video de la chocolatada solidaria en Kongacha: la comunidad y los voluntarios de la Fundación Atenea preparan chocolate caliente a leña para compartir.",
   "lead": "Subimos hasta Kongacha con ayuda, chocolate y regalos. La comunidad puso la leña, las manos y la sonrisa.",
   "alt": "Voluntaria de la Fundación Atenea reparte chocolate y regalos a niñas y niños en Kongacha",
-  "secs": [("Cómo se hace una chocolatada en la sierra", [
-     ("La comunidad carga con nosotros", "Apenas llega el vehículo, las niñas, los niños y sus familias ayudan a bajar las cajas."),
-     ("Chocolate a leña", "En la cocina, entre humo y vapor, las mujeres de Kongacha mueven la olla con sus trajes de colores. Todos quisieron ayudar, con entusiasmo."),
-     ("Una taza para cada quien", "El chocolate se reparte al aire libre, taza por taza, junto con los regalos."),
-   ]), ("Organiza o apoya una chocolatada solidaria", [
-     ("Qué hace falta", "Chocolate, leche, azúcar, tazas, ollas grandes, transporte y voluntarios. Lo más valioso es coordinar antes con la comunidad."),
-     ("Súmate a la próxima", 'Puedes <a href="voluntariado.html">postular como voluntaria o voluntario</a> o apoyar con insumos.'),
-   ])],
   "related": ["programa-ninez.html", "programa-ayuda.html"], "more": ["navidad-kongacha", "rumbo-a-kongacha", "show-navideno-ninos"], "t": 38.3,
  },
  {
@@ -143,14 +87,6 @@ VIDEOS = [
   "desc": "Video del abastecimiento de agua a cerca de 500 familias del Medio Piura con camión cisterna. Cada balde llenado es un alivio. Fundación Atenea.",
   "lead": "Cuando el agua falta, la comunidad se une. Llevamos una cisterna y los vecinos salieron con baldes, tinas y cilindros.",
   "alt": "Voluntario de la Fundación Atenea lleva dos baldes de agua a familias del Medio Piura",
-  "secs": [("Cómo fue el reparto de agua en el Medio Piura", [
-     ("La cisterna llega al barrio", "Un camión con agua para consumo humano se detiene frente a las casas y empieza el movimiento."),
-     ("Baldes, tinas y cilindros en fila", "La manguera va pasando de un recipiente a otro. Los vecinos se ayudan entre ellos para acomodar y cargar."),
-     ("Lo que dice un vecino", "Con la cisterna detrás, uno de los participantes habla sobre la jornada."),
-   ]), ("Por qué el agua es lo primero en una emergencia", [
-     ("Beber, cocinar y asearse", "Sin agua segura todo lo demás se complica: la comida, la higiene y la salud de las niñas y los niños."),
-     ("Cómo guardar el agua en casa", "Usa recipientes limpios y con tapa, y saca el agua con una jarra limpia, no con las manos."),
-   ])],
   "related": ["programa-ayuda.html", "programa-salud.html"], "more": ["inundaciones-catacaos", "alimentos-inundaciones-piura", "canastas-navidenas-piura"], "t": 11.9,
  },
  {
@@ -161,14 +97,6 @@ VIDEOS = [
   "desc": "Video de la entrega de canastas navideñas en Las Lomas, Piura: la Fundación Atenea visita a las familias con un mensaje sencillo, no están solos.",
   "lead": "Llegamos a Las Lomas con un mensaje sencillo: no están solos. Cada canasta es un gesto de cariño para las familias que nos recibieron.",
   "alt": "Voluntaria de la Fundación Atenea entrega una canasta navideña a una vecina de Las Lomas, Piura",
-  "secs": [("La entrega de canastas en Las Lomas", [
-     ("El camino hasta Las Lomas", "El video empieza entre el verde y el cielo cargado de nubes del camino a Las Lomas, en plena temporada de lluvias."),
-     ("Una canasta, un saludo", "Las vecinas pasan una por una. Cada entrega es una mirada, una sonrisa y unas palabras."),
-     ("La comunidad reunida", "Al final, familias y voluntarios posan juntos en el local donde nos recibieron."),
-   ]), ("Ayuda para familias de Las Lomas y la región Piura", [
-     ("A quién acompañamos", "A familias en situación de vulnerabilidad, en la ciudad y en los distritos. Toda la orientación es gratuita."),
-     ("Avísanos si conoces un caso", 'Si una familia cercana necesita apoyo, <a href="contacto.html">cuéntanos su situación</a>.'),
-   ])],
   "related": ["programa-ayuda.html"], "more": ["canastas-navidenas-piura", "navidad-tambo-grande", "agua-medio-piura"], "t": 12.4,
  },
  {
@@ -179,14 +107,6 @@ VIDEOS = [
   "desc": "Video de la Navidad en Tambo Grande, Piura: Papá Noel, juegos, música y regalos para niñas y niños, con voluntarios de la Fundación Atenea.",
   "lead": "Risas, juegos, música y regalos. Las niñas, los niños y sus familias nos recibieron con una alegría que nos llenó el corazón.",
   "alt": "Papá Noel saluda junto a un niño durante la Navidad de la Fundación Atenea en Tambo Grande, Piura",
-  "secs": [("La fiesta de Navidad en Tambo Grande", [
-     ("Un local lleno de color", "Globos rojos, animadoras y personajes reciben a las niñas y los niños que ya esperan sentados."),
-     ("Juegos con mamás y papás", "No solo juegan los más pequeños: las familias también salen al frente y se ríen con ellos."),
-     ("Regalos y foto con Papá Noel", "Las niñas y los niños se acercan, saludan y reciben su regalo de manos del equipo."),
-   ]), ("Palabras desde Tambo Grande", [
-     ("Una vecina con el micrófono", "Con un niño en brazos, una mujer habla frente a la comunidad. Su intervención ocupa la última parte del video."),
-     ("Gracias a quienes lo hicieron posible", "Detrás de cada regalo hay personas que donaron, empacaron y viajaron."),
-   ])],
   "related": ["programa-ninez.html"], "more": ["navidad-solidaria-utp", "show-navideno-ninos", "canastas-las-lomas"], "t": 23.8,
  },
  {
@@ -197,14 +117,6 @@ VIDEOS = [
   "desc": "Video del viaje a Kongacha: la Fundación Atenea cruza ríos crecidos, barro y neblina para llevar ayuda a niñas y niños de la sierra norte del Perú.",
   "lead": "La lluvia se llevó casi todo en Piura, pero teníamos una promesa. Cruzamos ríos crecidos, barro, neblina y noche cerrada para cumplirla.",
   "alt": "Camioneta de la Fundación Atenea cruza un río crecido rumbo a Kongacha",
-  "secs": [("El viaje a Kongacha, paso a paso", [
-     ("Alistar la carga", "Las manos del equipo aseguran las cajas antes de salir. Son varios vehículos y un camino largo por delante."),
-     ("Cruzar el río", "Las camionetas entran al agua una detrás de otra. Al otro lado había niñas y niños esperando."),
-     ("Trocha, neblina y noche", "El camino sube entre árboles y barro hasta que oscurece. En medio de la noche aparece el letrero de Kongacha."),
-   ]), ("Por qué valía la pena llegar", [
-     ("Lo perdimos casi todo, no la palabra", "A fines de noviembre, la lluvia inundó el lugar donde guardábamos los juguetes. El viaje se hizo igual."),
-     ("Lo que pasó al llegar", 'Hubo <a href="video-chocolatada-kongacha.html">chocolatada a leña</a> y una <a href="video-navidad-kongacha.html">fiesta de Navidad con la comunidad</a>.'),
-   ])],
   "related": ["programa-ayuda.html", "programa-ninez.html"], "more": ["chocolatada-kongacha", "navidad-kongacha", "lo-que-el-agua-no-se-lleva"], "t": 34.5,
  },
  {
@@ -215,14 +127,6 @@ VIDEOS = [
   "desc": "Video: la lluvia en Piura inundó el lugar donde la Fundación Atenea guardaba los juguetes de Navidad. Así volvimos a empezar y así puedes donar.",
   "lead": "El 26 de noviembre la lluvia se llevó casi todos nuestros juguetes de Navidad. Las manos, las promesas y las ganas siguen intactas.",
   "alt": "Voluntarios de la Fundación Atenea cargan cajas para preparar la Navidad después de las lluvias en Piura",
-  "secs": [("La noche en que la lluvia se llevó los juguetes", [
-     ("Aquella noche llovió como nunca", "El agua entró sin pedir permiso al lugar donde guardábamos, con tanto cariño, los regalos de la campaña de Navidad."),
-     ("Lo que quedó en el barro", "El video muestra las cajas, las muñecas y los juguetes arruinados. Cada uno tenía ya una niña o un niño esperándolo."),
-     ("Al día siguiente, manos a la obra", "Los voluntarios volvieron a cargar, a ordenar y a preparar regalos para que nadie se quede sin el suyo."),
-   ]), ("Cómo donar juguetes en Piura", [
-     ("Juguetes nuevos y en buen estado", "Los juguetes nuevos son los que mejor se reparten. Si tu empresa o colegio quiere organizar una colecta, te ayudamos a coordinarla."),
-     ("Escríbenos antes de llevarlos", 'Coordina por WhatsApp o revisa la <a href="guia-como-donar-en-piura.html">guía para donar en Piura</a>.'),
-   ])],
   "related": ["programa-ninez.html", "programa-ayuda.html"], "more": ["rumbo-a-kongacha", "alimentos-inundaciones-piura", "navidad-solidaria-utp"], "t": 60.6,
  },
 ]
