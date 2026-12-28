@@ -70,7 +70,7 @@ Llegaron las animadoras, Papá Noel y un reno. Después salió una tela enorme, 
 Hay una niña que gira, mira a la cámara y sonríe con toda la cara. Si alguien nos pregunta para qué subimos hasta allá, le mostramos esa toma.
 ## Llevamos juguetes, volvimos con alegría
 Los regalos pasaron de mano en mano entre las niñas y los niños. El video cierra con una frase que resume el día: llevamos juguetes y nos regalaron su alegría.
-Kongacha es una comunidad de la sierra norte del Perú, y llegar no es fácil. A fines de noviembre, la lluvia se había llevado <a href="video-lo-que-el-agua-no-se-lleva.html">casi todos los juguetes</a> que guardábamos para esta campaña. Volver a juntarlos fue trabajo de muchas personas, y a todas les pertenece un pedazo de este día.
+Kongacha es un centro poblado altoandino del distrito de Incahuasi, en la provincia de Ferreñafe, región Lambayeque. Llegar desde Piura no es fácil. A fines de noviembre, la lluvia se había llevado <a href="video-lo-que-el-agua-no-se-lleva.html">casi todos los juguetes</a> que guardábamos para esta campaña. Volver a juntarlos fue trabajo de muchas personas, y a todas les pertenece un pedazo de este día.
 ## La historia completa
 Este artículo cuenta la fiesta. Si quieres saber cómo llegamos, lee <a href="video-rumbo-a-kongacha.html">el viaje a Kongacha entre ríos crecidos</a>. Y si te da curiosidad cómo se cocina chocolate para toda una comunidad, está <a href="video-chocolatada-kongacha.html">la crónica de la chocolatada</a>.
 ¿Quieres venir en la próxima visita? <a href="voluntariado.html">Déjanos tus datos</a> y te contamos cómo participar.
@@ -115,7 +115,7 @@ Antes de donar a cualquier organización, infórmate. Preparamos una <a href="gu
 """,
 "chocolatada-kongacha": """
 Una mujer de blusa bordada remueve una olla enorme con un palo de madera. El vapor le tapa la cara por momentos. El fuego es de leña y la olla alcanza para muchas tazas. Así se preparó la chocolatada de Kongacha.
-Nosotros subimos con ayuda, chocolate y regalos. La comunidad puso sus manos, y todos quisieron ayudar con entusiasmo.
+Nosotros subimos con ayuda, chocolate y regalos. La comunidad puso sus manos, y todos quisieron ayudar con entusiasmo. Kongacha queda en el distrito de Incahuasi, provincia de Ferreñafe, en la sierra de Lambayeque.
 ## Nadie se quedó mirando
 Apenas se abrió la puerta del vehículo, las niñas, los niños y los adultos se acercaron a ayudar. En una de las primeras tomas, una chica pasa cargando una caja casi de su tamaño.
 Mientras tanto, en la cancha había partido. Los ponchos corrían detrás de la pelota, con los pinos al fondo.
@@ -185,7 +185,7 @@ Que en Tambo Grande hubiera regalos ese día se debe a quienes volvieron a donar
 """,
 "rumbo-a-kongacha": """
 El río venía crecido y del otro lado seguía el camino. La primera camioneta avanzó despacio, con el agua levantándose a los costados. Detrás venía la siguiente.
-Así fue buena parte del viaje a Kongacha, una comunidad de la sierra norte del Perú donde un grupo de niñas y niños nos esperaba por Navidad.
+Así fue buena parte del viaje a Kongacha, un centro poblado altoandino de Incahuasi, en Ferreñafe (Lambayeque), donde un grupo de niñas y niños nos esperaba por Navidad.
 ## Una promesa hecha antes de la lluvia
 El 26 de noviembre, una lluvia muy fuerte en Piura inundó el lugar donde guardábamos los juguetes de la campaña. Perdimos casi todo. Pero ya habíamos dado nuestra palabra. Al día siguiente los voluntarios empezaron de nuevo a preparar cada regalo. El video comienza con las manos del equipo asegurando la carga.
 ## Ríos, barro y neblina

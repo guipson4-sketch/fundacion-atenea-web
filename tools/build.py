@@ -676,9 +676,9 @@ def video_page(v):
 for _v in VIDEOS:
     video_page(_v)
 
-PAGES["videos.html"] = ("Videos de ayuda social en Piura · Fundación Atenea", "Videos de las jornadas de la Fundación Atenea: ayuda por inundaciones, agua, canastas navideñas y Navidad para niñas y niños de Piura y Kongacha.", "historias.html",
+PAGES["videos.html"] = ("Videos de ayuda social en Piura · Fundación Atenea", "Videos de las jornadas de la Fundación Atenea: ayuda por inundaciones, agua, canastas navideñas y Navidad para niñas y niños de Piura y Lambayeque.", "historias.html",
 phero([("historias.html","Historias"), "Videos"], 'Videos y crónicas de ayuda social <span class="ital mag">en Piura.</span>',
-  "Así se ve la ayuda cuando llega: inundaciones, agua, canastas y Navidad en Piura y en Kongacha. Mira el video y lee la crónica de cada jornada.",
+  "Así se ve la ayuda cuando llega: inundaciones, agua, canastas y Navidad en Piura y en Kongacha, Lambayeque. Mira el video y lee la crónica de cada jornada.",
   '<a class="btn btn-main" href="voluntariado.html">Ser voluntaria/o →</a><a class="btn btn-line" href="https://www.instagram.com/fundacionateneapiura/" target="_blank" rel="noopener">Síguenos en Instagram</a>') + f"""
 <section class="sec bg-white" id="emergencias"><div class="wrap">
   {shead("01","Emergencias",'Lluvias, inundaciones <span class="ital mag">y agua en Piura.</span>',"Ayuda para familias afectadas por las lluvias en Piura, Catacaos y el Medio Piura.")}
